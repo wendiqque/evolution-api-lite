@@ -1,3 +1,9 @@
+# 2.2.3 (2026-12-28 23:16)
+
+### Fixed
+
+* Changing which events a WhatsApp number sends to RabbitMQ, or turning them off, works again instead of always failing with "Invalid URL". The same goes for the WebSocket and SQS settings
+
 # 2.2.2 (2026-11-05 12:00)
 
 ### Features

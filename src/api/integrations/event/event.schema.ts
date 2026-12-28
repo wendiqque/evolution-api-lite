@@ -6,8 +6,9 @@ import { EventController } from './event.controller';
 export * from '@api/integrations/event/pusher/pusher.schema';
 export * from '@api/integrations/event/webhook/webhook.schema';
 
+// jsonschema resolves the $refs below against $id, which has to be a full URL: a bare uuid fails as "Invalid URL"
 export const eventSchema: JSONSchema7 = {
-  $id: v4(),
+  $id: `https://evolution-api/schemas/${v4()}`,
   type: 'object',
   properties: {
     websocket: {
