@@ -15,7 +15,8 @@ export class InstanceRouter extends RouterBroker {
     super();
     this.router
       .post('/create', ...guards, async (req, res) => {
-        console.log('create instance', req.body);
+        // Only the name: the body can hold secrets (webhook headers, token, proxy password)
+        console.log('create instance', req.body?.instanceName);
         const response = await this.dataValidate<InstanceDto>({
           request: req,
           schema: instanceSchema,

@@ -1,3 +1,9 @@
+# 2.2.4 (2026-12-28 23:37)
+
+### Fixed
+
+* Connecting a WhatsApp number no longer writes its private settings, such as the webhook secret or a proxy password, to the logs. Only the connection's name is logged
+
 # 2.2.3 (2026-12-28 23:16)
 
 ### Fixed
